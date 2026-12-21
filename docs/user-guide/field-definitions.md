@@ -33,7 +33,7 @@ The result is a [Frictionless Table Schema](https://framework.frictionlessdata.i
 a `frictionless.Schema`, so everything Frictionless does with a schema works on it.
 
 Each vocabulary field links to the permanent identifier of its concept scheme, such as
-`https://w3id.org/ihfc-iugg/vocabularies/exploration-methods`. The scheme's file, at the
+`https://w3id.org/ihfc-iugg/vocabularies/exploration-method`. The scheme's file, at the
 identifier with `.ttl` added, is downloaded into the `vocabularies` directory of the user cache
 directory for `ghfdb` (`~/.cache/ghfdb/vocabularies` on Linux) the first time it is needed. The
 two external vocabularies are downloaded from the address their field names.
@@ -77,7 +77,7 @@ it as a dictionary or a JSON file, call `schema.to_descriptor()` or `schema.to_j
    field.custom["obligation"]                   # 'M'
    field.custom["domain"]                       # ['B', 'S']
    field.custom["columnName"]                   # 'tc_method'
-   field.custom["vocabulary"]["scheme"]         # 'https://w3id.org/ihfc-iugg/vocabularies/conductivity-methods'
+   field.custom["vocabulary"]["scheme"]         # 'https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-method'
    field.constraints["enum"][0]                 # the first term, as written in a cell
    sorted(field.custom)[:3]                     # ['columnName', 'decimalPlaces', 'domain']
    ```

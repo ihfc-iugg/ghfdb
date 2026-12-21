@@ -139,7 +139,7 @@ A Frictionless Table Schema (research.md, "Frictionless Table Schema shape"):
       "domain": ["B", "S"],
       "qualityRelevance": "M-score",
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/conductivity-methods",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-method",
         "collection": null,
         "termForm": "label"
       },
@@ -189,8 +189,8 @@ A Frictionless Table Schema (research.md, "Frictionless Table Schema shape"):
   "notation": null}` and the field's `vocabulary` is `null`; their source is
   `fuchs-2023-appendix-a` (D-5).
 - **The vocabulary binding is written by hand as permanent identifiers**: `scheme` (such as
-  `https://w3id.org/ihfc-iugg/vocabularies/conductivity-methods`) and `collection` (such as
-  `https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections/in-situ`, or `null`). A scheme or
+  `https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-method`) and `collection` (such as
+  `https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction/in-situ`, or `null`). A scheme or
   collection its published file does not define stops the load (FR-016). No release, version or
   DOI is stated (FR-007).
 - **Allowed values of a vocabulary field** are the concepts of the scheme, or of the collection

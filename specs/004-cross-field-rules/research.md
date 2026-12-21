@@ -54,7 +54,7 @@ assessment team can confirm it. `other` and `unspecified` belong to no domain.
 The assessment field `A7` records a domain, but the data assessment team fills it in during review,
 after the check is run. It cannot be what the check reads.
 
-The mapping refers to the concepts of `https://w3id.org/ihfc-iugg/vocabularies/exploration-methods`
+The mapping refers to the concepts of `https://w3id.org/ihfc-iugg/vocabularies/exploration-method`
 by URI. The vocabularies have no collection for the two domains. Adding one would be the better
 home for the mapping, but it is a change to the vocabularies themselves and waits on the same
 confirmation.

@@ -439,8 +439,8 @@ class TestExternalVocabularies:
         assert not any(term.startswith("Base") for term in enum)
 
 
-CONDUCTIVITY_METHODS = "https://w3id.org/ihfc-iugg/vocabularies/conductivity-methods"
-CONDUCTIVITY_SOURCES = "https://w3id.org/ihfc-iugg/vocabularies/conductivity-sources"
+CONDUCTIVITY_METHODS = "https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-method"
+CONDUCTIVITY_SOURCES = "https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-source"
 
 
 def packaged_vocabulary_fields() -> list[dict[str, Any]]:

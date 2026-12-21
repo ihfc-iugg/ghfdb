@@ -10,8 +10,8 @@ test reports a change.
 ## Where the files come from
 
 A concept scheme is published at its identifier with `.ttl` added. For
-`https://w3id.org/ihfc-iugg/vocabularies/exploration-methods` the file is
-`https://w3id.org/ihfc-iugg/vocabularies/exploration-methods.ttl`. The package downloads the file
+`https://w3id.org/ihfc-iugg/vocabularies/exploration-method` the file is
+`https://w3id.org/ihfc-iugg/vocabularies/exploration-method.ttl`. The package downloads the file
 the first time a field needs it and keeps it in a cache directory outside the repository:
 
 - the `vocabularies` directory in the user cache directory for `ghfdb`, which

@@ -79,7 +79,7 @@ Avoid "determination", "entry" and "record" for a row. Say **child**.
 | **Controlled vocabulary** | One of the IHFC Controlled Vocabularies: a SKOS concept scheme with a permanent identifier, published as a Turtle file at that identifier with `.ttl` added. Lithology and stratigraphic age instead take the terms of two external SKOS schemes the upload template names, each read from a file the field names. Reserve "vocabulary" for these. A list of column names is not a vocabulary. |
 | **Concept** | One entry of a controlled vocabulary, identified by its URI. |
 | **Term** | How a concept is written in a workbook cell: its label or notation in square brackets, such as `[Core samples]` or `[LOGeq]`, or for lithology and stratigraphic age the last segment of its URI, bare, such as `acidic_igneous_material`. |
-| **Vocabulary identifier** | The permanent address of a concept scheme or collection, such as `https://w3id.org/ihfc-iugg/vocabularies/exploration-methods`. A vocabulary field links to it in the field schema, and its allowed values are read from the file published there. |
+| **Vocabulary identifier** | The permanent address of a concept scheme or collection, such as `https://w3id.org/ihfc-iugg/vocabularies/exploration-method`. A vocabulary field links to it in the field schema, and its allowed values are read from the file published there. |
 
 ## Quality
 

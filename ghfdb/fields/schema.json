@@ -303,7 +303,7 @@
       "qualityRelevance": null,
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/geographic-environments",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/geographic-environment",
         "collection": null,
         "termForm": "label"
       },
@@ -553,7 +553,7 @@
       "qualityRelevance": null,
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/exploration-methods",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/exploration-method",
         "collection": null,
         "termForm": "label"
       },
@@ -1125,8 +1125,8 @@
       "qualityRelevance": "M-score",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections",
-        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections/in-situ",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction",
+        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction/in-situ",
         "termForm": "label"
       },
       "separator": null,
@@ -1173,8 +1173,8 @@
       "qualityRelevance": null,
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections",
-        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections/instrumental",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction",
+        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction/instrumental",
         "termForm": "label"
       },
       "separator": null,
@@ -1221,8 +1221,8 @@
       "qualityRelevance": "perturbation flags",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections",
-        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections/sedimentation",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction",
+        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction/sedimentation",
         "termForm": "label"
       },
       "separator": null,
@@ -1269,8 +1269,8 @@
       "qualityRelevance": "perturbation flags",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections",
-        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections/erosion",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction",
+        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction/erosion",
         "termForm": "label"
       },
       "separator": null,
@@ -1317,8 +1317,8 @@
       "qualityRelevance": "perturbation flags",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections",
-        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections/topography",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction",
+        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction/topography",
         "termForm": "label"
       },
       "separator": null,
@@ -1365,8 +1365,8 @@
       "qualityRelevance": "perturbation flags",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections",
-        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections/paleoclimate",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction",
+        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction/paleoclimate",
         "termForm": "label"
       },
       "separator": null,
@@ -1413,8 +1413,8 @@
       "qualityRelevance": "perturbation flags",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections",
-        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections/transient-surface-temperature",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction",
+        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction/transient-surface-temperature",
         "termForm": "label"
       },
       "separator": null,
@@ -1461,8 +1461,8 @@
       "qualityRelevance": "perturbation flags",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections",
-        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections/convection",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction",
+        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction/convection",
         "termForm": "label"
       },
       "separator": null,
@@ -1509,8 +1509,8 @@
       "qualityRelevance": "perturbation flags",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections",
-        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections/heat-refraction",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction",
+        "collection": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction/heat-refraction",
         "termForm": "label"
       },
       "separator": null,
@@ -1602,7 +1602,7 @@
       "qualityRelevance": null,
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-probes",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/heat-flow-probe",
         "collection": null,
         "termForm": "label"
       },
@@ -2262,7 +2262,7 @@
       "qualityRelevance": null,
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/temperature-corrections",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/temperature-correction",
         "collection": null,
         "termForm": "label"
       },
@@ -2309,7 +2309,7 @@
       "qualityRelevance": null,
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/temperature-corrections",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/temperature-correction",
         "collection": null,
         "termForm": "label"
       },
@@ -2732,7 +2732,7 @@
       "qualityRelevance": "M-score",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/conductivity-sources",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-source",
         "collection": null,
         "termForm": "label"
       },
@@ -2780,7 +2780,7 @@
       "qualityRelevance": "M-score",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/conductivity-location",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-location",
         "collection": null,
         "termForm": "label"
       },
@@ -2828,7 +2828,7 @@
       "qualityRelevance": "M-score",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/conductivity-methods",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-method",
         "collection": null,
         "termForm": "label"
       },
@@ -2876,7 +2876,7 @@
       "qualityRelevance": "M-score",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/conductivity-saturation",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-saturation",
         "collection": null,
         "termForm": "label"
       },
@@ -2924,7 +2924,7 @@
       "qualityRelevance": "M-score",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/conductivity-conditions",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-measurement-condition",
         "collection": null,
         "termForm": "label"
       },
@@ -2972,7 +2972,7 @@
       "qualityRelevance": "M-score",
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/conductivity-pt-function",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-pt-function",
         "collection": null,
         "termForm": "label"
       },
@@ -3067,7 +3067,7 @@
       "qualityRelevance": null,
       "constraints": {},
       "vocabulary": {
-        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/conductivity-strategy",
+        "scheme": "https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-strategy",
         "collection": null,
         "termForm": "label"
       },

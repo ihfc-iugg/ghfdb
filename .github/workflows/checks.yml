@@ -158,7 +158,7 @@ jobs:
         run: echo "::notice::The tests did not run, because the change needs none. See the Scope job."
 
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           python-version: ${{ matrix.python-version }}
       - run: uv sync --locked

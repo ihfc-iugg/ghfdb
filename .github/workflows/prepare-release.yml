@@ -24,7 +24,7 @@ permissions:
 
 jobs:
   prepare:
-    uses: django-mvp/shared/.github/workflows/prepare-release.yml@v0.6.0
+    uses: django-mvp/shared/.github/workflows/prepare-release.yml@v0.8.0
     with:
       bump: ${{ inputs.bump }}
     secrets:
